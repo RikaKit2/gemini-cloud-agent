@@ -41,7 +41,9 @@ jobs:
           sudo rm -rf /var/lib/apt/lists/*
           mold --version
 
-      - uses: dtolnay/rust-toolchain@master
+      - uses: dtolnay/rust-toolchain@nightly
+        with:
+          components: rustc-codegen-cranelift, rustfmt, clippy
 
       - uses: Swatinem/rust-cache@v2
 
@@ -73,7 +75,9 @@ jobs:
           sudo rm -rf /var/lib/apt/lists/*
           mold --version
 
-      - uses: dtolnay/rust-toolchain@master
+      - uses: dtolnay/rust-toolchain@nightly
+        with:
+          components: rustc-codegen-cranelift, rustfmt, clippy
 
       - uses: Swatinem/rust-cache@v2
 
