@@ -1,0 +1,15 @@
+# .cargo/audit.toml
+# Security audit configuration for cargo-audit
+# All ignored advisories MUST specify:
+# 1. Origin Chain (parent -> intermediate -> vulnerable)
+# 2. Rationale (why it cannot be upgraded or why it is not exploitable)
+
+[advisories]
+ignore = [
+    # Origin Chain: gemini-cloud-agent -> chrono 0.4.45
+    # Rationale: Informational unmaintained warning (no active security exploit); used solely for `Utc::now().to_rfc3339()` formatting.
+    "RUSTSEC-2026-0543",
+]
+
+[yanked]
+# enabled = false

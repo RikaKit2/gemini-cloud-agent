@@ -1,0 +1,11 @@
+/target
+target/
+result
+result-*
+.env
+*.env
+.DS_Store
+*.tar.gz
+*.sha256
+codecov.json
+downloaded_artifacts/
